@@ -1,0 +1,11 @@
+@use '../utils/variables' as v;
+@use '../base/resets' as r;
+
+.footer{
+    background-color: #000;
+    width: 100%;
+    text-align: center;
+    &__copyright{
+        color: #d3d3d3;
+    }
+}

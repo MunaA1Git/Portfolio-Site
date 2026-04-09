@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Responsive web development portfolio homepage built with HTML, SCSS, and BEM methodology.">
+    <title>Protfolio</title>
+    <link rel="stylesheet" href="../dist/main.css">
+</head>
+
+<body>
+   
+
+    <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="navbar__logo-link">
+            <h2 class="navbar__logo">Portfolio</h2>
+        </a>
+        <ul class="navbar__list" role="list">
+            <li class="navbar__item">
+                <a href="#projects" class="navbar__link">Projects</a>
+            </li>
+            <li class="navbar__item">
+                <a href="#" class="navbar__link">Skills</a>
+            </li>
+            <li class="navbar__item">
+                <a href="#" class="navbar__link">Resume</a>
+            </li>
+            <li class="navbar__item">
+                <a href="#" class="navbar__link">Contact</a>
+            </li>
+        </ul>
+    </nav>
+    <main id="main-content">
+        <section class="Intro-banner">
+            <div class="Intro-banner__top">
+                <img src="../src/img/01.jpg" alt="Portrait of Muna Abdo" class="Intro-banner__personalPicture">
+
+                <div class="Intro-banner__title-container">
+                    <h1 class="Intro-banner__title">
+                        Muna Abdo's Web Development Portfolio
+                    </h1>
+
+                    <p class="Intro-banner__description">
+                        Passionate web developer specializing in creating beautiful, responsive, and user-friendly
+                        websites. With expertise in
+                        modern frameworks and a keen eye for design, I transform ideas into digital experiences that
+                        make an impact.
+                    </p>
+
+                    <div class="Intro-banner__buttons">
+                        <button class="button button--mywork" aria-label="View my projects">View My Work</button>
+                        <button class="button button--contact" aria-label="Get In touch">Get In Touch</button>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <section class="latest-projects" id="projects" aria-labelledby="projects-title">
+            <div class="latest-projects__titleContainer">
+                <h2 id="projects-title" class="latest-projects__title">Latest Projects</h2>
+                <p class="latest-projects__description">Check out some of my recent work showcasing modern web
+                    development and
+                    design.</p>
+            </div>
+
+            <div class="latest-projects__bottom">
+                <article class="latest-projects__item" aria-labelledby="project1-title">
+                    <h3 class="latest-projects__itemsTitle" id="project1-title">E-Commerce Platform</h3>
+                    <p class="latest-projects__content">A modern, responsive e-commerce platform with seamless user
+                        experience
+                        and secure payment integration.</p>
+                    <img src="../src/img/E-Commerce-Platform.jpg" alt="E-Commerce Platform project picture"
+                        class="latest-projects__image">
+                </article>
+
+                <article class="latest-projects__item" aria-labelledby="project2-title">
+                    <h3 class="latest-projects__title" id="project2-title">Mobile App Dashboard</h3>
+                    <p class="latest-projects__content">Interactive dashboard interface for mobile applications with
+                        real-time
+                        data visualization and analytics.</p>
+                    <img src="../src/img/Mobile-App-Dashboard.webp" alt="Mobile App Dashboard project picture"
+                        class="latest-projects__image">
+                </article>
+
+                <article class="latest-projects__item" aria-labelledby="project3-title">
+                    <h3 class="latest-projects__title" id="project3-title">Portfolio Website</h3>
+                    <p class="latest-projects__content">Clean and minimal portfolio website showcasing projects with
+                        smooth
+                        animations and intuitive navigation.</p>
+                    <img src="../src/img/portfolio.png" alt="Portfolio Website project picture"
+                        class="latest-projects__image">
+                </article>
+            </div>
+
+            <button class="button latest-projects__button--view" aria-label="View all projects in the portfolio">View
+                All Projects</button>
+        </section>
+    </main>
+    <footer class="footer" role="contentinfo">
+        <p class="footer__copyright">&copy; 2026 Muna Abdo. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

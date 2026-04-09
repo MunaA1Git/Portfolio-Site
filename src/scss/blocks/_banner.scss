@@ -1,0 +1,128 @@
+@use 'buttons' as *;
+@use '../utils/variables' as v;
+
+.Intro-banner {
+    position: relative;
+    background-image: url("../../img/Programming.webp");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding: v.$space-large*1.5 0;
+
+    &__personalPicture {
+        width: v.$profile-picture-size;
+        height: v.$profile-picture-size;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-left: v.$space-large;
+        border: 4px solid white;
+        animation: slideFromLeft 1s ease-out forwards;
+    }
+
+    &__top {
+        display: flex;
+        align-items: center;
+        gap: v.$space-large;
+    }
+
+    &__title-container {
+        display: flex;
+        flex-direction: column;
+        gap: v.$space-small;
+        max-width: 500px;
+        animation: slideFromRight 1s ease-out forwards;
+    }
+
+    &__title {
+        font-size: v.$font-size-heading;
+        color: #fff;
+    }
+
+    &__description {
+        font-size: v.$font-size-paragraphs;
+        margin-top: v.$space-medium;
+        color: #fff;
+    }
+
+    &__buttons {
+        display: flex;
+        gap: v.$space-small;
+        margin-top: v.$space-medium;
+    }
+
+    @media (max-width: v.$tablet) {
+        &__top {
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: v.$space-large * 1.5;
+        }
+
+        &__personalPicture {
+            margin-left: 0;
+        }
+    }
+
+    @media (max-width: v.$mobile) {
+        padding: v.$space-medium * 5 0;
+
+        &__buttons {
+            flex-direction: column;
+            gap: #{v.$space-medium + 2px}; 
+            align-items: center;
+        }
+
+        &__title-container {
+            max-width: 90%;
+        }
+
+        &__title {
+            font-size: v.$font-size-heading * 0.66;
+        }
+
+        &__description {
+            font-size: v.$font-size-paragraphs * 0.875;
+        }
+
+        &__personalPicture {
+            width: v.$profile-picture-size * 0.8;
+            height: v.$profile-picture-size * 0.8;
+        }
+    }
+
+}
+
+.Intro-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(128, 0, 128, 0.4);
+}
+
+.Intro-banner>* {
+    position: relative;
+    z-index: 1;
+}
+@keyframes slideFromLeft {
+    0% {
+        transform: translateX(-100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideFromRight {
+    0% {
+        transform: translateX(100px);
+        opacity: 0;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}

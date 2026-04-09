@@ -1,0 +1,84 @@
+@use '../utils/variables' as v;
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    padding: 1rem 2rem;
+    position: sticky;
+    top: 0;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    animation: shrinkNav linear both;
+    animation-timeline: scroll();
+    animation-range: 0 150px;
+
+    //Using of Nesting
+    &__logo-link {
+        text-decoration: none;
+    }
+
+    &__logo {
+        color: v.$heading-color;
+        transition: 0.2s;
+
+        &:hover {
+            color: v.$hover-focus-color;
+
+        }
+    }
+
+    &__list {
+        list-style: none;
+        display: flex;
+        gap: v.$space-large;
+        font-size: large;
+    }
+
+    &__link {
+        text-decoration: none;
+        color: v.$text-color;
+
+        &:hover {
+            color: v.$hover-focus-color;
+            text-decoration: underline;
+        }
+    }
+
+@media (max-width: v.$tablet) {
+    padding: 0.7rem 1.5rem;
+
+    &__list {
+        gap: v.$space-medium;
+        font-size: medium;
+    }
+}
+
+
+@media (max-width: v.$mobile) {
+
+    flex-direction: column;
+    gap: v.$space-small;
+    padding: 0.6rem 1rem;
+
+    &__list {
+        flex-direction: column;
+        align-items: center;
+        gap: v.$space-small;
+    }
+}
+
+}
+@keyframes shrinkNav {
+
+    0% {
+        padding: 1rem 2rem;
+    }
+
+    100% {
+        padding: 0.3rem 2rem;
+    }
+
+}

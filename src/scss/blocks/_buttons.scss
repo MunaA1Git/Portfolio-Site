@@ -1,0 +1,33 @@
+@use '../utils/variables' as v;
+
+.button {
+    border-radius: v.$large-raduis;
+    font-size: v.$space-medium;
+    width: v.$button-width;
+    text-align: center;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.button--mywork,
+.latest-projects__button--view {
+    background-color: v.$button-color;
+    color: #fff;
+}
+
+.button--mywork:hover,
+.latest-projects__button--view:hover {
+    background-color: v.$hover-focus-color;
+    transform: scale(1.05);
+}
+
+.button--contact {
+    background-color: #fff;
+    color: #0f14a3;
+}
+
+.button--contact:hover {
+    transform: scale(1.05);
+}
